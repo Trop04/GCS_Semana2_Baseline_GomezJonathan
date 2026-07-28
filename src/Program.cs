@@ -8,7 +8,7 @@ namespace Asynchronous_Programming
         static async Task Main(string[] args)
         {
             do { 
-            Console.WriteLine("Escribe una palabra");
+            Console.WriteLine("Escribe una palabra que encontrar");
             string word = Console.ReadLine();
             searchForWord(word);
             } while (true);
