@@ -1,0 +1,44 @@
+# config.example
+# ---------------------------------------------------------------------------
+# Archivo de EJEMPLO de configuración controlada para el proyecto
+# "Asynchronous Programming - Buscador de Palabras Aleatorio".
+#
+# Este archivo NO contiene valores reales ni credenciales. Es una plantilla
+# que documenta los parámetros de configuración esperados por el sistema
+# en versiones futuras, en las que dichos parámetros se externalizarán del
+# código fuente (ver SDD_v1.md, sección "Decisiones técnicas").
+#
+# Para usar en un entorno real: copiar este archivo como "config" o
+# "appsettings.json" (según el formato adoptado) y ajustar los valores.
+# NUNCA versionar el archivo de configuración real si contiene datos
+# sensibles; solo esta plantilla de ejemplo debe subirse al repositorio.
+# ---------------------------------------------------------------------------
+
+[General]
+# Entorno de ejecución: development | staging | production
+Environment=development
+
+# Nivel de log: Debug | Info | Warning | Error
+LogLevel=Info
+
+[BusquedaAleatoria]
+# Conjunto de caracteres permitido para la generación aleatoria de cadenas
+CharacterSet=ABCDEFGHIJKLMNOPQRSTUVWXYZ
+
+# Numero maximo de intentos antes de abortar la busqueda (0 = sin limite)
+MaxAttempts=1000000
+
+# Tiempo maximo de busqueda en segundos antes de abortar (0 = sin limite)
+TimeoutSeconds=60
+
+# Longitud minima y maxima permitida para la palabra ingresada
+MinWordLength=1
+MaxWordLength=8
+
+[Concurrencia]
+# Numero maximo de busquedas simultaneas permitidas en segundo plano
+MaxConcurrentSearches=5
+
+[Version]
+# Version del esquema de configuracion (para control de compatibilidad)
+ConfigSchemaVersion=1.0
