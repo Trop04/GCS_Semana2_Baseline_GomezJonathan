@@ -13,24 +13,6 @@ Describir de forma breve la arquitectura, los componentes y las decisiones técn
 
 El sistema sigue una arquitectura muy simple de **un solo proceso, un solo módulo**, típica de una aplicación de consola educativa. No existen capas de presentación/negocio/datos separadas; todo el comportamiento reside en la clase `Program`.
 
-```
-┌─────────────────────────────────────────────┐
-│                  Program (Main)              │
-│                                               │
-│   ┌───────────────┐      ┌────────────────┐  │
-│   │  Bucle de      │      │  searchForWord  │  │
-│   │  entrada        │─────▶│  (async void)   │  │
-│   │  (Console I/O) │      └───────┬────────┘  │
-│   └───────────────┘              │           │
-│                                    ▼           │
-│                        ┌────────────────────┐ │
-│                        │ RandomlyCreateAsync │ │
-│                        │  (Task<int>)         │ │
-│                        │  vía Task.Run        │ │
-│                        └────────────────────┘ │
-└─────────────────────────────────────────────┘
-```
-
 ## Componentes
 
 | Componente | Tipo | Responsabilidad |
