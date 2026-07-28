@@ -18,6 +18,7 @@ Este documento describe los requisitos funcionales y no funcionales del sistema 
 | RF-04 | Ejecución asíncrona de la búsqueda | La búsqueda debe ejecutarse en una tarea en segundo plano (`Task`) sin bloquear el hilo principal, permitiendo que el bucle de solicitud de nuevas palabras continúe operando. |
 | RF-05 | Reporte de resultados | Una vez encontrada la coincidencia, el sistema debe informar por consola el número de intentos, la hora de inicio y la hora de finalización de la búsqueda. |
 | RF-06 | Ciclo continuo de solicitud | El sistema debe permitir ingresar múltiples palabras de forma consecutiva sin necesidad de reiniciar la aplicación. |
+| RF-07 | Validación de entrada | El sistema debe validar que la palabra ingresada no esté vacía ni contenga espacios antes de iniciar la búsqueda, mostrando un mensaje de error si la entrada no es válida. |
 
 ## Requisitos No Funcionales
 
